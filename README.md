@@ -26,6 +26,9 @@ Main/
 2. 引用文献请确保 `references.bib` 文件路径正确。
 3. 图片资源可在文档中通过相对路径插入。
 
+## 部分预览
+![alt text](image.png)
+
 ## 致谢
 - [Typst](https://typst.app/)：用于编辑和编译 `.typ` 文件。
 
