@@ -11,12 +11,14 @@
 - `main.typ`：主文档，可能为 Typst 格式的学术或课程相关内容。
 - `references.bib`：参考文献数据库，通常用于文档引用。
 - `cover.png`：图片资源，可能用于文档插图。
+- `main.pdf`：编译生成的 PDF 文档。
 
 ## 目录结构
 ```
 Main/
 ├── main.typ
 ├── references.bib
+├── main.pdf
 └── cover.png
 ```
 
